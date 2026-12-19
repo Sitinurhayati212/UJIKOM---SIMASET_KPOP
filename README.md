@@ -1,9 +1,9 @@
 # UJIKOM---SIMASET_KPOP
 
-SIMASET KPOP — Sistem Manajemen Data Pengguna dan Produk
+# SIMASET KPOP — Sistem Manajemen Data Pengguna dan Produk
 Aplikasi web berbasis PHP Native yang digunakan untuk mengelola data pengguna dan produk pada SIMASET KPOP. Aplikasi ini menerapkan konsep CRUD (Create, Read, Update, Delete) dengan tampilan antarmuka menggunakan Bootstrap 5 serta notifikasi interaktif menggunakan SweetAlert2.
 
-Fitur Utama
+## Fitur Utama
 Dashboard: Menampilkan ringkasan jumlah data produk dan pengguna serta informasi data terbaru.
 Manajemen Data Produk: Menampilkan, menambahkan, mengedit, dan menghapus data produk.
 Manajemen Data Pengguna: Menampilkan, menambahkan, mengedit, dan menghapus data pengguna.
@@ -14,14 +14,14 @@ Validasi Input: Memastikan data yang dimasukkan sesuai dengan ketentuan sistem.
 Keamanan Data: Menggunakan Prepared Statements (mysqli) untuk query database dan htmlspecialchars() untuk membantu mencegah serangan XSS.
 Notifikasi SweetAlert2: Menampilkan pemberitahuan keberhasilan maupun kegagalan saat melakukan operasi data.
 
-Teknologi yang Digunakan
+## Teknologi yang Digunakan
 PHP Native
 MySQL / MariaDB
 Bootstrap 5
 SweetAlert2
 HTML5
 
-Cara Menjalankan di Lokal (Laragon)
+## Cara Menjalankan di Lokal (Laragon)
 Salin folder proyek ke C:\laragon\www\simaset.
 Jalankan Apache dan MySQL melalui Laragon.
 Buka phpMyAdmin melalui http://localhost/phpmyadmin.
